@@ -1,4 +1,4 @@
-module rising_edge_detector (
+module rising_edge_detector(
     input wire clk,
     input wire rst,
     input wire signal_in,
