@@ -5,7 +5,7 @@ module rising_edge_detector (
     output reg pulse_out
 );
 
-    wire signal_in0;
+    reg signal_in0;
 
     always @(posedge clk) begin
         if (rst) begin
